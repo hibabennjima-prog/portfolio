@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.6;          
+    background-color: #f8f8f8; 
+    color: #333;               
+}
+header {
+    background-color: #292b2c; 
+    color: #fff;              
+    padding: 1em 0;            
+    text-align: center;
+}
+header h1 {
+    color: #fff;              
+    padding: 20px 0;
+    text-align: center;
+}
+nav {
+    text-align: center;
+    padding: 15px 0;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+nav a:hover {
+    color: #ffc107;
+}
+section {
+    padding: 40px 20px;
+    max-width: 80%;
+    margin: 20px auto;
+    background-color: #ffc107;
+}
+section ul {
+    list-style-type: none;
+}
+
+#about-me img {
+    width: 200px;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+#about-me img:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #d3d3d3 ;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+article {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+article p {
+    padding: 20px;
+    text-align: justify;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: #292b2c;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #292b2c;
+    color: #fff;
+    padding: 12px 24px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: #ffc107;
+}
+
+footer {
+    background-color: #292b2c;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+footer a:hover {
+    color: #ffc107;
+}
+
+#social-media {
+    font-size: 30px;
+}
